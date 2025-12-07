@@ -1,0 +1,10 @@
+#
+# Example 1
+#
+MD_STEPS      1000           // nuclear dynamics steps
+N_ATOMS       15             // atom numbers
+DT_N          0.0005         // time step for nuclear propagation
+SUB_STEPS     100            // sub steps for electron propagation
+N_S           2              // number of singlet states
+N_T           0              // number of triplet states
+METHOD        2              // 1:GTSH;2:ZHU-NAKAMURA
